@@ -1,0 +1,25 @@
+{
+  "name": "portfolio_sutan_rasya",
+  "version": "2.0.0",
+  "description": "Portfolio website for Sutan Rasya Nuriskandar with modern design",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --minify"
+  },
+  "keywords": [
+    "portfolio",
+    "web developer",
+    "tailwind",
+    "responsive",
+    "modern"
+  ],
+  "author": "Sutan Rasya Nuriskandar",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^4.1.17"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17"
+  }
+}
